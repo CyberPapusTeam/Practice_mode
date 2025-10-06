@@ -12,5 +12,5 @@ class Persona:
         print (f"La persona {self.nombre} tiene {self.edad} de edad")
 
 usuario = Persona("Adrian", 19)
-usuario.Nombre
-usuario.Edad
+usuario.Nombre()
+usuario.Edad()
