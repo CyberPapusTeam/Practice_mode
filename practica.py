@@ -14,3 +14,6 @@ class Persona:
 usuario = Persona("Adrian", 19)
 usuario.Nombre()
 usuario.Edad()
+usuario2 = Persona("Alda", 19)
+usuario2.Nombre()
+usuario2.Edad()
